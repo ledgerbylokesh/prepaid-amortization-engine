@@ -1,0 +1,1 @@
+{"PrepaidRegister":{"key":"ScheduleKey","select":["ScheduleKey","Company","OriginalDecimal","Version","ReviewState"],"fields":{"Title":"string","Company":"string","ScheduleKey":"string","Currency":"string","OriginalDecimal":"string","RecognizedDecimal":"string","Version":"number","ReviewState":"string"}}}

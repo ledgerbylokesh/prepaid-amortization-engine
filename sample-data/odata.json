@@ -1,0 +1,10 @@
+{
+  "@odata.context": "https://finance.example.invalid/data/$metadata#DemoPrepaidSchedules",
+  "value": [
+    {"company":"FIC-A","id":"SCHED-1","currency":"INR","amount":"900.00","prior":"0.00","voucherDate":"2026-04-01","start":"2026-04-01","end":"2026-06-29","cutoff":"2026-04-30","capitalized":false,"prepaid":"A100","expense":"A600"},
+    {"company":"FIC-A","id":"SCHED-2","currency":"INR","amount":"900.00","prior":"310.00","voucherDate":"2026-03-01","start":"2026-03-01","end":"2026-05-29","cutoff":"2026-04-30","capitalized":true,"prepaid":"A100","expense":"A600"},
+    {"company":"FIC-B","id":"SCHED-3","currency":"INR","amount":"300.00","prior":"0.00","voucherDate":"2026-04-15","start":"2026-05-01","end":"2026-05-30","cutoff":"2026-04-30","capitalized":false,"prepaid":"A100","expense":"A600"},
+    {"company":"FIC-B","id":"SCHED-4","currency":"INR","amount":"300.00","prior":"200.00","voucherDate":"2026-03-12","start":"2026-03-12","end":"2026-04-10","cutoff":"2026-04-30","capitalized":true,"prepaid":"A100","expense":"A600"},
+    {"company":"FIC-C","id":"SCHED-5","currency":"INR","amount":"900.00","prior":"0.00","voucherDate":"2026-04-10","start":"2026-03-01","end":"2026-05-29","cutoff":"2026-04-30","capitalized":false,"prepaid":"A100","expense":"A600","priorPeriod":true}
+  ]
+}
